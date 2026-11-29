@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pl">
 <head>
@@ -137,7 +136,11 @@ border-bottom:2px solid transparent;
 .portfolio-tab.active{color:#c4a77c;border-bottom-color:#c4a77c}
 .portfolio-panel[hidden]{display:none}
 
-.reels-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.reels-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.reel-card{min-width:0;border:1px solid #292929;background:#101010;padding:12px}
+.reel-video{position:relative;width:100%;aspect-ratio:9/16;overflow:hidden;background:#000}
+.reel-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.reel-caption{margin:13px 4px 3px;color:#c4a77c;font-size:10px;letter-spacing:2px}
 .reels-empty{
 grid-column:1/-1;padding:60px 20px;text-align:center;
 border:1px solid #252525;color:#888;line-height:2;font-size:13px;
@@ -573,9 +576,18 @@ target="_blank" rel="noopener noreferrer">
 
 <div class="portfolio-panel" id="reels-panel" hidden>
 <div class="reels-grid">
-<div class="reels-empty">
-<h3>Materiały wideo już wkrótce.</h3>
-Pracuję nad nowymi realizacjami — niedługo pojawią się tutaj pierwsze filmy.
+<div class="reel-card">
+<div class="reel-video">
+<iframe
+src="https://www.youtube.com/embed/s-q3Ji2Q4J8"
+title="SPECJALIZTA PHOTOGRAPHY — film"
+loading="lazy"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen>
+</iframe>
+</div>
+<p class="reel-caption">SPECJALIZTA PHOTOGRAPHY</p>
 </div>
 </div>
 </div>
